@@ -1,0 +1,32 @@
+{
+  "name": "wrkspce",
+  "version": "1.0.0",
+  "description": "",
+  "main": "arthimaticoperator.js",
+  "scripts": {
+    "test": "jest"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mercyolive/wkspce.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/mercyolive/wkspce/issues"
+  },
+  "homepage": "https://github.com/mercyolive/wkspce#readme",
+  "devDependencies": {
+    "jest": "^29.7.0"
+  },
+  "dependencies": {
+    "sqlite3": "^6.0.1"
+  },
+    "jest": {
+    "testMatch": [
+      "**/ASSIGNMENTTWO/*.test.js"
+    ]
+  }
+}
